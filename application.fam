@@ -1,0 +1,21 @@
+App(
+    appid="eepro_g",
+    name="EEPROg",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="eeprom_app_24cxx",
+    cdefines=["APP_EEPROG"],
+    requires=[
+        "gui",
+        "i2c",
+    ],
+    sources=[
+        "src/*.cpp",
+    ],
+    stack_size=2 * 1024,
+    order=21,
+    fap_icon="src/icons/main_icon.png",
+    fap_category="GPIO",
+    fap_author="Fred Corp.",
+    fap_version="1.0",
+    fap_description="EEPROM 24Cxx programmer via I2C with read, write, erase and dump/restore options.",
+)
